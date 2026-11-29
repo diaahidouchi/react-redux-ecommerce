@@ -1,16 +1,52 @@
-# React + Vite
+# DiaaStore — React + Redux + Node.js + SQLite E-Commerce
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Full-stack e-commerce web application built with React, Redux Toolkit, Vite, Node.js (Express), and SQLite (`better-sqlite3`).
 
-Currently, two official plugins are available:
+## Project Structure
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- `src/` — React + Redux Toolkit frontend
+- `backend/` — Node.js + Express REST API and SQLite database (`backend/data/ecommerce.db`)
+- `scripts/dev.mjs` — Runs both frontend and backend together in development
 
-## React Compiler
+## Running the App
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Install dependencies (if not already installed):
+   ```bash
+   npm install
+   npm --prefix backend install
+   ```
 
-## Expanding the Oxlint configuration
+2. Run both backend and frontend concurrently:
+   ```bash
+   npm run dev:all
+   ```
+   Or run them separately:
+   ```bash
+   npm run server:dev   # Backend API on http://localhost:5000
+   npm run dev          # Frontend Vite dev server on http://localhost:5173
+   ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## API Endpoints
+
+- `GET /api/health` — Health & database status
+- `GET /api/products` — List products (`?category=...&search=...`)
+- `GET /api/products/:id` — Get single product
+- `POST /api/products` — Create product
+- `PUT /api/products/:id` — Update product
+- `DELETE /api/products/:id` — Delete product
+- `GET /api/categories` — List product categories
+- `GET /api/cart` — Get session cart
+- `POST /api/cart` — Add item to cart
+- `PATCH /api/cart/:productId` — Update item quantity
+- `DELETE /api/cart/:productId` — Remove item from cart
+- `DELETE /api/cart` — Clear cart
+- `GET /api/orders` — List orders
+- `POST /api/orders` — Checkout and create order
+
+## Testing & Verification
+
+```bash
+npm run test:backend
+npm run lint
+npm run build
+```
