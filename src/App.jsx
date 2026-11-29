@@ -5,7 +5,6 @@ import {
   Headphones,
   RotateCcw,
   ShieldCheck,
-  Sparkles,
   Truck,
 } from 'lucide-react';
 import { fetchCategories, fetchProducts } from './redux/productsSlice';
@@ -85,15 +84,12 @@ export default function App() {
             {/* Hero Showcase Section */}
             <section className="store-hero-banner-section">
               <div className="store-hero-content">
-                <div className="store-hero-tag">
-                  <Sparkles size={13} />
-                  <span>Flagship 2026 Collection</span>
-                </div>
+                <span className="store-hero-tag">NEW COLLECTION 2026</span>
                 <h1 className="store-hero-heading">
-                  Precision Acoustics &amp; Workspace Luxury
+                  Audio &amp; Workspace Essentials
                 </h1>
                 <p className="store-hero-subtext">
-                  Handpicked studio-grade headphones, tactile mechanical keyboards, and precision desk essentials crafted for discerning creators.
+                  Carefully selected headphones, mechanical keyboards, and workspace tools designed for daily performance, durability, and focus.
                 </p>
 
                 <div className="store-hero-cta-group">
@@ -136,14 +132,6 @@ export default function App() {
                       'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1000&q=80';
                   }}
                 />
-                <div className="store-hero-overlay" />
-                <div className="store-hero-floating-badge">
-                  <span className="store-badge-glow" />
-                  <div>
-                    <strong>100% Genuine</strong>
-                    <span>Verified Authentic</span>
-                  </div>
-                </div>
               </div>
             </section>
 

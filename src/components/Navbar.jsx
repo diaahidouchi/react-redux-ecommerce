@@ -16,8 +16,8 @@ export default function Navbar({ currentView, setCurrentView, search, setSearch 
     <header className="store-navbar-wrapper">
       <div className="store-topbar-banner">
         <div className="store-topbar-content">
-          <span>✨ <strong>Exclusive Launch:</strong> Free Express Delivery across Algeria on all orders over DA 10,000</span>
-          <span className="store-topbar-tag">Official 2-Year Warranty</span>
+          <span>Free express delivery across Algeria on all orders over DA 10,000</span>
+          <span className="store-topbar-tag">2-Year Official Warranty</span>
         </div>
       </div>
 
